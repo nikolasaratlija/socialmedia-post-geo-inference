@@ -1,0 +1,15 @@
+# APIs and Social Media
+praw
+atproto
+python-dotenv
+
+# Data Processing
+zstandard
+typing-extensions
+
+# Inference and LLM
+ollama
+
+# Utilities
+tqdm
+requests
