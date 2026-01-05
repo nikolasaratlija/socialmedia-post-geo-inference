@@ -5,6 +5,8 @@ This project performs geographic inference on social media users from Reddit and
 ## Setup
 
 ### 1. Prerequisites
+* Create BlueSky account for the API (https://docs.bsky.app/docs/get-started), only account handle and password are needed.
+* Obtain a Reddit API key
 * Python 3.10 or higher.
 * Ollama: Install and run Ollama on your local machine. Ensure you have pulled the model you intend to use (e.g., llama3).
 * ArcticShift Data: Download Reddit .zst archive files from the ArcticShift repository (https://github.com/ArthurHeitmann/arctic_shift/blob/master/download_links.md).
@@ -16,10 +18,10 @@ pip install -r requirements.txt
 ### 3. Environment Configuration
 Create a .env file in the root directory and populate it with your API credentials:
 
-REDDIT_CLIENT_ID=your_reddit_id
-REDDIT_CLIENT_SECRET=your_reddit_secret
-BLUESKY_HANDLE=your_handle.bsky.social
-BLUESKY_PASSWORD=your_app_password
+- REDDIT_CLIENT_ID=your_reddit_id
+- REDDIT_CLIENT_SECRET=your_reddit_secret
+- BLUESKY_HANDLE=your_handle.bsky.social
+- BLUESKY_PASSWORD=your_app_password
 
 ## Project Structure
 * main/arcticshift/: Contains scripts for processing Reddit ZST archives.
